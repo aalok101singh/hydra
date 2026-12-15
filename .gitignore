@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+# Regenerate with: python scripts/reproduce.py
+data/
+backups/
+
+# Released on Hugging Face and Kaggle, not in git
+weights/
+
+hydra-now and beyond.md

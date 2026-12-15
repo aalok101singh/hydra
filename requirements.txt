@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+lightgbm
+transformers
+torch
+accelerate
+peft
+safetensors
+tqdm
